@@ -1,1 +1,5 @@
-#Add the project dependencies to this file
+# Runtime dependency
+Django>=4.2
+
+# Test dependency
+pytest>=8.0
